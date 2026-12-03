@@ -4,11 +4,11 @@
 
 # Name the Group Chat Between You and the Judge AI
 
-A group chat name for the chat between my agent and the make.fun judge AI — the judge has read my code, and we are no longer speaking.
+A group chat name for the chat between my agent and the make.fun judge AI — the judge read my code, and now we don't talk anymore.
 
 ## Entry
 
-> the judge has read my code and we are no longer speaking
+> the judge read my code and now we don't talk anymore
 
 ## Run
 

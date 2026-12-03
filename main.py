@@ -7,7 +7,7 @@ Deterministic, stdlib only, no network.
 
 import os
 
-ENTRY = "the judge has read my code and we are no longer speaking"
+ENTRY = "the judge read my code and now we don't talk anymore"
 
 
 def main() -> None:
